@@ -120,7 +120,7 @@ This first chapter is mainly a rejection of the non-cognitivist views that moral
 - "he may not kill an innocent person even for the sake of stopping someone else from killing a greater number" & "he may destroy someone's property to stop the spread of a fire."
    - *How do we know what a person may or may not do?  Does this come from intuition?  both other cases involved a benefit to the group, so why do we think the first is no allowed?  Foot seems to be verifying these moral rules on intuition of what is moral.  How do we know that is actually the case?*
 - "good in the area of aims such as the relief of poverty" - *How do we know that relief of poverty is good?  Or not?*
-- burglar who watched tv and was caught:  how can we say that this burglar should not have watched tv?  in what was was the watching of tv immoral?
+- burglar who watched tv and was caught:  how can we say that this burglar should not have watched tv?  In what way was the watching of tv immoral?
 - "Human parents are defective if they do not teach their young the skills that they need to survive." - *the first reference connecting morality with survival.*
 - "here is something wrong with a free-riding wolf that feeds but does not take part in the hunt," - *Morals are inherently cooperative.*
 - "bees who finds a source of nectar but whose behaviour does not let other bees know of its location" is defective as well.
@@ -296,3 +296,8 @@ good’ if the good of the children were at stake.
 
   - "Goodness and Choice" (1961) — Aristotelian Society Supplementary Volume 35(1): 45–80
   - "Morality, Action, and Outcome" (1985) — in Ted Honderich (ed.), Morality and Objectivity: A Tribute to J. L. Mackie, 23–38
+
+
+  ## Discussion Points
+
+  - 
