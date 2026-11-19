@@ -1,4 +1,4 @@
-#  Denial of Continuous Creation
+#  Continuous Creation
 
 Many forms come into existence on their own without needing external help.  This seems to be a concept that the human mind naturally rejects.  Whether you call it self organization, or continual creation, it is the basic idea that you don’t need something external to a form, to cause that form to become. So we invent Gods.
 
@@ -12,7 +12,7 @@ These forms do not “come from somewhere else” but instead are created in pla
 
 Theists find this so hard to understand, that they have to invent a God to make all this happen.
 
-## How this Blindness is Expressed
+## Creationists reject this
 
 A theist invents a god to be the cause of things that organize on their own.
 
