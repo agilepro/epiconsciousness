@@ -20,6 +20,8 @@ So let me ask the simple question: we know God is infinitely powerful, why does 
 
 > if the Creator appeared unmistakably every day, many people would seek Him without genuinely loving Him
 
+Such a strange notion that "true love" comes from no knowing the details about a thing.  If you knew those details, you wouldn't really love him.  Strange.
+
 Let's assume that God is glorious, and knowing for sure that he is glorious would not diminish in any way the genuineness of the love. If you love is for the God as he factually exists, then knowing those facts clearly only helps your love to be more genuine.
 
 What reason could be given to believe that his hiding makes him more genuinely lovable?  Do Christians secretly believe that there is something hideous about God that would make otherwise good Christians fail to love him.  If don't think any Christian would accept this as a reason, because all Christians believe God to be perfectly glorious.

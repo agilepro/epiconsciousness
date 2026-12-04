@@ -16,6 +16,10 @@ Also, they don't extrapolate from known causes.  We know that animals can change
 
 All this logic is nonsense, but it is what their audience wants to hear, so it is greedily lapped up.
 
+## Forensics
+
+Claiming that evolution does not work because nobody has ever seen an animal evolve, is like a victim bleeding out on the floor through a bullet wound, and the detective denying that they were shot because he didn't *see* the bullet actually go through the flesh.
+
 ## Changing Kinds
 
 Why can't an animal of one kind change into an animal of another kind?  The only difference is the DNA.  The basic material is the same: carbon, hydrogen, oxygen.  The organic chemistry founded on molecules consisting of chains of carbon atoms are the same for all life on earth.  
