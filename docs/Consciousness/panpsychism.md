@@ -1,6 +1,6 @@
 # On Panpsychism
 
-Panpsychism is a subject I take seriously, because there are many respectable philosophers arguing for this possibility, but I disagree with them and this page is my attempt to explain why.  I am open to the idea, but have not found conclusive evidence that rules out emergent consciousness.
+Panpsychism a theory promoted by many respectable philosophers.  I carefully disagree with them and this page is my attempt to explain why.  I am open to the idea, but have not found conclusive evidence that rules out emergent consciousness.
 
 :::tip[Key Takeaway]
 

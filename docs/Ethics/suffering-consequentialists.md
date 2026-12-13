@@ -21,3 +21,10 @@ Pain does not feel bad because it is morally bad to do things that cause pain, b
 For example, poking a stick in your eye hurts.  Imagine if it felt good.  If poking your eye with a stick felt good, everyone would be doing it, and a lot of people would be blind.  Blindness is a big disadvantage for survival.  Thus anyone who felt pleasure at this died out long ago (long before humans, probably).
 
 The reason a moral act is good, is because it helps you and your tribe to survive.  It just happens that we evolved to suffer more when we do things that threaten our survival.  The goal of morality is not to reduce suffering, but it happens to do this because survival and suffering are linked.
+
+## Pain Can Be Good
+
+Suffering is good sometimes.  Consider feeling pain -- universally pain is considered suffering.  
+
+**Congenital analgesia** - There are people born without ability to feel pain. One of the biggest problems with their miserable existence is breaking bones (or further complicating small fractures) while they sleep.  People who can feel pain don't break bones while they sleep.  The pain prevents you from breaking your own bones, which is undeniably good.
+
