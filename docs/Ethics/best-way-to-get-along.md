@@ -332,3 +332,31 @@ But nothing could be more important than that.
 - Friedrich Nietzsche, *Beyond Good and Evil* and *On the Genealogy of Morality*
 - Robert Axelrod, *The Evolution of Cooperation*
 - Jonathan Haidt, *The Righteous Mind*
+
+
+## Questions
+
+> In the Roman time itself, Rome was the most powerful and successful civilization in the world. Was slavery wrong at the time?
+
+The best evidence suggests that Romans felt that slavery was perfectly fine.  Rich, poor, master, slave - God puts us into those positions according to some inscrutable plan that we could never guess at.  The average Roman probably felt that if you were a slave, God had some good reason to put you there, and there is nothing particularly immoral about it.
+
+Here is the thing: we are a product of our times and I dare say that if you lived in Roman times, you would believe that slavery is moral.  400 years ago the prevailing opinion was that bloodletting was moral, and everyone was perfectly OK with it.  It actually causes great harm, and we can say confidently that it was actually immoral, but nobody knew it at the time.
+
+Now keep in mind that conventional morals is separate from optimal morals.  While conventional morals suggest slavery is moral, it might still be that according to optimal morals it was immoral.  Conventional morality approaches optimal morality over time, but they are different.
+
+> if a very powerful warring civilization rises up and takes over the West, and brings back in slavery. Would slavery be therefore right again?
+
+Essentially yes:  it would need to "take over" in the sense that it becomes dominant and stable.  If that were to happen then slavery would be moral according to conventional morals, but we don't know for sure about optimal morals.
+
+> Morality is not the product of culture.  Morality requires something that transcends culture.
+
+Very well put.  Nature does transcend culture.  Notice that culture does not "produce" these morals, but simply lives or dies by them.  No culture "decides" to die.  The forces that causes a culture to survive or die certainly transcends the cultures that are subject to them.  A theist believes these forces come from something "intelligent and personal like a human" that commanded morality, while a natural moralist see these forces as impersonal and emanating from the universe itself.
+
+> Goodness transcends whatever society thinks.
+
+I agree and that is exactly my point: morality does not depend on what society thinks.  A society that live immorally simply dies, and may have no understanding what it is that they did wrong.  Similarly a society that survives may have no idea what it is doing right.  It is important to understand that optimal morality simply exists and it is not necessarily anything that a society _thinks_.
+
+> Real morality should not change.  God provides morality that is absolute and unchanging.
+
+In 1 Timothy 5:23 Paul advises Timothy to take a little wine for his stomach and frequent illnesses. Is this moral when we know that alcohol can irritate the stomach, and doctors wouldn't generally recommend it today? This may have made some sense where water was unsafe. Since the kinds of technology we have today were not available then, this might in fact have been "actually" moral given the resources available, but not actually moral today. This is a case where optimal morality might depend on technology available at the time. A believer would reject the idea that true morality might change because they make the assumption that a perfect being must have made the perfect morals exactly once and for all time.
+
