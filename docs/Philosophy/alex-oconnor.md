@@ -188,15 +188,29 @@ Usually people mean you could have done different if the circumstances were diff
 
 The real meaning is: are you the author of your actions.
 
-If a thing is determined: is it determined inside you or inside of you?  Follow the change to the termination.  If not determined, it is random.
+Alex askes you to follow the chain of causality: Something is ether determined by something or it is not.  What determined that?  Is it determined inside you or outside of you?  Follow the chain to the termination.  If not determined, it is random.
 
-Two kinds of freedom:  freedom to, and freedom from.  Driving to the airport, late for a flight, but turn the wrong way to get a pack of cigarettes because of addiction.  Was this free will?  Addiction is difficult.  Some think:  Going to the airport was free, but the tobacconist is not free.  Theists think the other way around.  
+However this analysis considers everything in an instant, but what about memory?  If I tell you there is going to be free ice cream this evening, and then later you go, did I determine your going?  You went based on memory, but can we say that memory was determined by me?
 
-Imagine a totalitarian who says: "You think you want X, but you actually want Y"  But imagine that is God telling you that.
+My reading is that my telling you changed you, but then when it came time to go, "you" determined what you did based on this and many other memories.  The fact that memories are caused by external events does not really matter, it is still you doing the determining because "you" are the aggregate some of your learning.
+
+Talks about probability of determination, but that is silly.
+
+Two kinds of freedom:  freedom to, and freedom from.  Driving to the airport, late for a flight, but turn the wrong way to get a pack of cigarettes because of addiction.  Was this free will?  Addiction is difficult.  Some think:  Going to the airport was free because it was most rational, but the going to tobacconist is not free because it was bad for you and from addiction.  Free will is associated with doing what is best for you.
+
+Theists think the other way around.  
+
+Imagine a totalitarian who says: "You think you want X, but you actually want Y."  I know what you want better than you, I can force you to be free.  But that is nonsense.
+
+But imagine that is God telling you that.
 
 Physicalist view:  Top-down causation giving you the freedom to do what you want.  Emergent mind then actually controls what you do.  But O'Conner does not believe in emergence.  Then makes a strawman asking how "free will emerges" which is not what a physicalist is arguing.
 
 Non-physicalist: soul is separate from the universe.  Why does the soul make such a decision?  Either there is a fact about the soul that makes it do X or Y, or not, and in that case is it randomness.
+
+There is an illusion that you could have done otherwise.  You can't.
+
+Split brained experiment.  Tell one half of brain to do something, and when they do, the other half of the brain makes something up about why they did it.  Real reason and rationalized reason does not need to be the same.
 
 ## Philosophy vs. Religion?
 
@@ -234,13 +248,15 @@ What is the best argument?  Consciousness - not really proof for God, but profun
 
 Asking why there is something rather than nothing, is making a claim that there could have been nothing.  It is possible that there could be nothing, but might be a language artifact, but how can you argue that nothing is likely at all?
 
-Existence simply exists by definition.  Similar to the ontological proof for God.  There is "existence" so it must exist.  Quantum vacuum is not actually nothing - it actually weighs something.  Why is that?  Krauss says: nothing isn't nothing any more.
+Existence simply exists by definition.  There is "existence" so it must exist.  Quantum vacuum is not actually nothing - it actually weighs something.  Why is that? 
 
-Aquinas says that the essence exists even if no instances exist.  They get their existence from something else.  There must be one thing whose essence is existence.  God is a synonym for being.  The essence of existence is that it must exist.
+ Similar to the ontological proof for God.  Aquinas says that the essence exists even if no instances exist.  They get their existence from something else.  There must be one thing whose essence is existence.  God is a synonym for being.  The essence of existence is that it must exist.
+
+If something can come from nothing, why doesn't it happen all the time.  Krauss says: nothing isn't nothing any more.
 
 If two things had nothing between them, they would be touching.  There are no holes in a straw, because holes don't exist, they are the absence of something. True nothing also has no axiom that nothing can come from it.
 
-Bertrand Russel: the universe just is, and that is all.  O'Connor: OK to believe something without justification.  
+Bertrand Russel: the universe just is, and that is all.  Brute fact.  O'Connor: OK to believe something without justification.  
 
 There is nothing that makes 2+2 equal 4, it is just defined that way.
 

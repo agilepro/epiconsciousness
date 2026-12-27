@@ -360,3 +360,23 @@ I agree and that is exactly my point: morality does not depend on what society t
 
 In 1 Timothy 5:23 Paul advises Timothy to take a little wine for his stomach and frequent illnesses. Is this moral when we know that alcohol can irritate the stomach, and doctors wouldn't generally recommend it today? This may have made some sense where water was unsafe. Since the kinds of technology we have today were not available then, this might in fact have been "actually" moral given the resources available, but not actually moral today. This is a case where optimal morality might depend on technology available at the time. A believer would reject the idea that true morality might change because they make the assumption that a perfect being must have made the perfect morals exactly once and for all time.
 
+> What about human rights?  Where do they fit in?
+
+A right is a guideline for behavior that has been removed from case-by-case measurement on purpose, because the measurement is untrustworthy in exactly the cases where it matters most.  They define protections against specific actions in all contexts without regard to the context.
+
+Rights are  discoveries, not axioms. "No human may be owned" is not written in the stars. It is a compressed, teachable result of a very long trial. Rights are to morality what vitamins are to cuisine: real requirements, found the hard way, now statable as rules so each generation doesn't have to rediscover them through scurvy.
+
+Rights are the formalization of "Necessary Caution." Rights are what that caution looks like when written down. They mark the line where "good for the hive" stops being a valid argument — because a hive that kills its bees isn't a hive.
+
+Rights sit on the optimal/conventional divide. "Romans had no right against enslavement" is true of conventional morality and false of optimal morality. Rights language is best read as a claim about the optimum — which is why it's always phrased as an accusation against existing law rather than a description of it. Every rights claim in history has been made by someone whose legal system denied it.
+
+The hard problem with rights is membership, not content. There has never been much disagreement that persons mustn't be killed, enslaved, or tortured. The disagreement is always about who counts as a person — slaves, women, children, foreigners, the unborn, the enemy, and (the live one, which you push back on in your FOM Q&A) non-human animals. Nearly all moral progress in Part 7 is circle-expansion, not rule-revision. So any theory of rights is really a theory of moral-circle membership wearing a disguise.
+
+>  if morality is to have any force, it needs to be binding and an obligation
+
+Seems that morally good actions are "good ideas with an 'or else' clause" which forces you to do them. Humans have powerful ways of punishing people who fail to conform to the culture.
+
+Obligation is an agreement between a person and their tribe, right? Paying taxes is an obligation. I might claim that I disagree, and I might refuse to pay taxes, however there is a common sense within the tribe that I really should pay taxes and failing to do so make me a violator of a social norm (or maybe even a law).
+
+Is this obligation objective? I see the obligation as a social force which usually but not always matches up with an optimal morality. Different cultures place different obligations on people. Do you really think obligations are objective?
+

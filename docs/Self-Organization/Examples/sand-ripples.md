@@ -18,3 +18,13 @@ A very similar thing happens underwater.  The water flows over, often as the res
 
 **Self-Organized**: Each ripple causes the ripple around it.  The sand and the wind are a given condition that must exist, but the exact placement of the ripples is organized purely from the existing ripples.  One might envision that some "accidental" ripple started the process -- it is hard to say how it starts, but once established the ripple-building process does everything else from the existing ripples.
 
+
+## What About Entropy?
+
+> Matter is being organized here, why isn't this a violation of the 2nd law of thermodynamics which states that entropy (disorder) must always increase?
+
+Because energy is flowing through the system and entropy is not equally distributed.  
+
+Energy comes from the sun, which drives the winds that blow the sand.  In the process of blowing the sand, the wind becomes more disordered while the sand become ordered.  We only see the organization of the sand, not the added disorder of the wind.  On the net whole entropy increases, but the sand part still gets more organized.
+
+The driving of this self organization does not in any way violate the 2nd law of thermodynamics.  The system increases order in part of the system, while increasing disorder at other parts of the system.  

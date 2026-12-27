@@ -15,3 +15,15 @@ The fact that living things can grow, and that they grow all on their own, is th
 There is not only a single kind of organization.  There are many nested layers of organization:
 
 ![](living-things-2.jpg)
+
+## What About Entropy?
+
+> Matter is being organized here, why isn't this a violation of the 2nd law of thermodynamics which states that entropy (disorder) must always increase?
+
+Because energy is flowing through the system and entropy is not equally distributed.  
+
+That energy for plants is from the sun, and it arrives in low entropy form of visible light waves.  The plant uses this energy to create molecules that fuel the rest of the plant.  Animals eat the plants and get the energy that way.  The energy is ultimately radiated back out to space in higher entropy infrared waves.  Without the sun, there would be no plants or animals.
+
+The driving of this self organization does not in any way violate the 2nd law of thermodynamics.  The system increases order in part of the system, while increasing disorder at other parts of the system.  
+
+If you were to put a big box around the plant, it would die.

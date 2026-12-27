@@ -22,3 +22,12 @@ They also will move.  The fact that the shape of the sand dune is causing the ex
 
 * [The Science Behind Sand dunes](https://blog.byjus.com/knowledge-vine/how-are-sand-dunes-formed/) is a blog post from 2022 that explains the three different ways that sand is moved by the wind, and how those all contribute to the size and shape of a sand dune.
 
+## What About Entropy?
+
+> Matter is being organized here, why isn't this a violation of the 2nd law of thermodynamics which states that entropy (disorder) must always increase?
+
+Because energy is flowing through the system and entropy is not equally distributed.  
+
+Energy comes from the sun, which drives the winds that blow the sand.  In the process of blowing the sand, the wind becomes more disordered while the sand become ordered.  We only see the organization of the sand, not the added disorder of the wind.  On the net whole entropy increases, but the sand part still gets more organized.
+
+The driving of this self organization does not in any way violate the 2nd law of thermodynamics.  The system increases order in part of the system, while increasing disorder at other parts of the system.  
