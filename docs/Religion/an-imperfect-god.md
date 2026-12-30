@@ -1,3 +1,7 @@
+---
+  title: An Imperfect God
+  sidebar_position: 4
+---
 #  An Imperfect God
 
 Christians and many other theistic traditions propose that their God is the ultimate of perfection. Not just the ultimate possible, but absolutely and truly perfect. In this post I’d like to explore the motivation and consequence of this point of view.

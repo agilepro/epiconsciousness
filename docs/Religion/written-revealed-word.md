@@ -1,5 +1,6 @@
 ---
   title: Written Revealed Word
+  sidebar_position: 8
 ---
 #  Written Revealed Word can’t possibly be True
 

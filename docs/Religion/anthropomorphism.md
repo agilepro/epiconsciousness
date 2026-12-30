@@ -1,4 +1,7 @@
-
+---
+  title: Humanizing God
+  sidebar_position: 3
+---
 # Humanizing God
 
 ## Problem

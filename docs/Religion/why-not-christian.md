@@ -1,3 +1,7 @@
+---
+  title: Why I am not a Christian
+  sidebar_position: 7
+---
 # Why I am not a Christian
 
 I am a seeker and looking for why this universe is as amazing as it is.  I present many thoughts about life and the universe in this web site.  But still there are those who insist I should follow Jesus.  Well, been there, done that, and I have concluded for many reasons it is a sham.  This page is to bring all that together.

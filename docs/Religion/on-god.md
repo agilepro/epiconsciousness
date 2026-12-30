@@ -1,3 +1,7 @@
+---
+  title: On God
+  sidebar_position: 1
+---
 #  On God
 
 The big question: “Do you believe in God?”  I have written a lot here on various related topics, but here is my attempt to answer this question directly.

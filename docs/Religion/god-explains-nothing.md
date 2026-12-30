@@ -1,3 +1,7 @@
+---
+  title: God Explains Nothing
+  sidebar_position: 6
+---
 # God Explains Nothing
 
 In this section we consider the theory that things occurred in the history of the universe because God made them happen.  When we agree that something like the big bang or the formation of the stars actually did occur, then what addition explanation do we get from by saying that God did it?

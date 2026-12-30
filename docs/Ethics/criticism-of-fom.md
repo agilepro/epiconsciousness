@@ -76,3 +76,23 @@ These are four important arguments to make, however, in conclusion they don’t 
 *   Codependency makes everything more complex, because multiple cultures could exist in optimal positions that would not be possible without the other, but that still reinforces that the moral position is objective.  These cultures are not facing off because they have opinions, but that their positions relative to each other are objectively measured.
 *   Success of a culture seems always to depend on the well being of the citizens.  A culture that is successful, but leaves the citizens miserable, will tend to lose citizens overall.  At some level, good societies always have people with high well-being.  They can credibly be tied together.
 *   No guarantee of fairness is not a problem.  I am arguing that morals are objective, not that they are fair.  Also, we don’t necessarily know what the right moral rules are.  I am saying only that there exist (at least one) optimum set of rules that will allow a culture to thrive.  I make no guarantee of equality or fairness.
+
+## Questions
+
+> Homosexuality in the United States in 1970 compared to 2026: In 1970 83% of the US population viewed homosexual conduct as immoral (numbers even higher worldwide).  Currently, it’s only 20 some percent  So my question to you is, is homosexual conduct, moral or immoral?
+
+What you are running up against is two different concepts of morality.
+
+Level 2 - Conventional Morality is the social norms that are exhibited by a particular culture, such as United States in 1970.
+
+Level 1 - Optimal Morality is the theoretical best way to behave.
+
+Conventional Morality approximates Optimal Morality for the simple reason that any culture that gets too far from the optimum dies out because other cultures compete and "win".  
+
+There is no way to know that the Optimal Morality is, except by trying it out in a culture (tribe/community/city/country) and seeing if the culture dies, and that can take hundreds of years.  Also, the conventional morality is shifting all over the place from generation to generation at the same time.
+
+The next caution is that morality is strongly context sensitive.  Is it good to lie?  That depends on the situation, and you need to include details of context.  Are you talking to Nazis that have made it known they are going to kill the person you have knowledge of?  Optimal Morality is not so simple as to represent "all lies are bad" as Kant tried to do.
+
+So you question is: Is homosexuality moral according to Optimal Morals?   We see the shift in conventional morals from 1970 to 2025.  Unfortunately, there is no way to know whether this is coming closer to or further away from Optimal Morality.
+
+My speculation is that homosexuality is not ultimately morally bad, and that comes from comparing countries and their amount of freedom.  If you list the countries that make homosexuality a capital offense, they are all (pardon the expression) shithole countries that fail on many reasons.  My guess is that since the US thrived from 1970 to 2025 it probably indicates that gays are closer to moral than immoral.

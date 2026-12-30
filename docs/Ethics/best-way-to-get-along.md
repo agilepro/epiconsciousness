@@ -31,7 +31,8 @@ This essay makes that case in eight steps:
 7. Conventional morals change over time, as Nietzsche showed in his account of the shift from Roman to modern values, and this change is a kind of evolution.
 8. Because optimal morals are fixed by the real requirements of human group life, we cannot simply choose or agree upon what is moral. We can only discover it, approximate it, or fail at it.
 
----
+
+![](./windy-girl.jpg)
 
 ## Part 1: The Ancient Meaning of Morality — The Good Life
 

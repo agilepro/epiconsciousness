@@ -2,6 +2,8 @@
 
 Math is a tool that humans have invented and use to model natural occurrences.  Don't be confused between the model that depends on math, and what nature does, which never needs to do any math.  Nature just does what it does, because it could not do anything else, but it never needs to use math to do it.
 
+Don't make the mistake of believing that the universe is "governed by mathematics".  That would be confusing reality with the model that we use to reason about reality.
+
 ## Models Are Descriptive
 
 When we learn physics, we learn equations that describe the motion of things around us.  We learn the theory of how things interact, and from that we can predict some thing about the future, like where a thrown ball will land.
@@ -10,9 +12,21 @@ It is important to remember that these equations are descriptive:  they describe
 
 The emergent behavior is then subject to more mathematical modeling.  For example both temperature and pressure are emergent phenomena, and the perfect gas law relates temperature and pressure of gaseous matter in a confined volume.  Animal populations are modeled with some kind of population dynamics.  All of these models use math of different flavors.
 
+## Planets
+
+All planets are spherical.  Does nature perform a calculation to determine the right radius needed to product the volume to get all the material to fit?  No.  The material simply "falls" into the lowest energy state possible, that gets everything as close as possible, and that happens to be a sphere.
+
+So human invent a mathematical concept of a sphere as a model of the shape of a planet.  They might have started with octagons for all we know -- just kidding -- but finally found the sphere was the best fit with nature.
+
+But planets are not spherical, they have mountains and valleys and an oblation at the equator.  Nature did not produce an exact sphere, but the sphere is only an approximation to nature that is "good enough" for most purposes.
+
+Is this a discovery or an invention? The math was invented, and it was discovered to fit planetary shape to a good enough level. But nature makes approximate spherical planets without the math being invented.
+
+Planetary orbits are elliptical.  Did nature calculate what an ellipse is, and then make the planet follow that?  No.  The elliptical shape is simply the shape that occurs if you are falling constantly in a field that decreases as the square of the distance.  We tried different formulae until hitting upon the ellipse which was that "best fit" that was good enough.  Again, it turns out that orbits are not exactly ellipses due to what we call relativistic corrections.
+
 ## Examples
 
-Here are a couple of examples that illustrate
+Here are a list of examples that illustrate
 
 * A planet forms to be very close to spherical, not because it does any geometry. The particles simply attract each other with gravity, and they slosh around until the sphere results because that is the lowest energy arrangement.
 * Soap bubbles form spheres for a similar reason: the molecules in the surface of the bubble are pulling together, and a sphere just happens to be the shape that represents the most amount of pulling can happen.  Nature does not calculate the surface area of the sphere, nor does it try to minimize the surface area.
